@@ -16,3 +16,8 @@
 - The browser uses the visitor's local clock for the displayed date. `data/current-day.json` records the scheduled workflow's update; it is not the source of the browser's current date.
 - Keep the daily workflow's `America/Sao_Paulo` timestamps, signed commits, and secret handling accurate in documentation.
 - GitHub Pages publishes the repository root from `main`. Preserve this deployment configuration when changing site structure.
+
+## README footer
+
+- End the repository README with the shared Bedatty Engineering footer from [the organization README](https://github.com/Bedatty-Engineering/.github/blob/main/README.md). Keep it identical across repositories.
+- Do not add a separate `Credits` section just to repeat Bedatty Engineering ownership or maintainer attribution. Keep license and copyright notices in their own section.
