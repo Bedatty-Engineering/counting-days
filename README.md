@@ -84,6 +84,10 @@ The workflow gets the commit author name and ID-based `noreply` email from the a
 
 GitHub Pages publishes the repository root from `main`, with HTTPS enforced. The live site is available at [calendar.bedatty.com](https://calendar.bedatty.com/).
 
+## 📦 Releases
+
+Stable releases are created from conventional commits merged into main. Release notes use emoji categories and credit the pull request author beside each change. See [GitHub Releases](https://github.com/Bedatty-Engineering/counting-days/releases) for published versions.
+
 ## 📄 License
 
 Copyright (C) 2026 Lucas C. Bedatty. Licensed under the [GNU General Public License v3.0 only](LICENSE) (`GPL-3.0-only`).
