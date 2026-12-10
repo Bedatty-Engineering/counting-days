@@ -87,3 +87,10 @@ GitHub Pages publishes the repository root from `main`, with HTTPS enforced. The
 ## 📄 License
 
 Copyright (C) 2026 Lucas C. Bedatty. Licensed under the [GNU General Public License v3.0 only](LICENSE) (`GPL-3.0-only`).
+
+---
+
+<p align="center">
+  <a href="https://github.com/Bedatty-Engineering"><strong>Bedatty Engineering</strong></a> — personal projects and experiments<br />
+  <sub>Thank you for stopping by.</sub>
+</p>
